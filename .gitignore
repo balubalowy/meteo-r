@@ -1,0 +1,10 @@
+# R session & temp files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.bak
+
+# OS temp files
+.DS_Store
+Thumbs.db
